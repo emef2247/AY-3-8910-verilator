@@ -1,0 +1,3 @@
+build/
+tests/probes/*.wav
+tests/*.wav
